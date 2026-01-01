@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}معرض المنتجات{% endblock %}
+
+{% block content %}
+    <h2>قائمة المنتجات المتاحة</h2>
+    
+    <div class="product-grid">
+        
+        {% for product in products %}
+        <div class="product-card">
+            
+            <img src="{{ url_for('static', filename='images/' + product.image) }}" 
+                 alt="صورة {{ product.name }}" 
+                 class="product-image"
+            >
+            
+            <h3 class="product-name">
+                <a href="{{ url_for('product_detail', product_id=product.id) }}">
+                    {{ product.name }}
+                </a>
+            </h3>
+            
+            <p class="price">{{ product.price }} $</p>
+            
+            {% if product.id > 0 %}
+            <a href="{{ url_for('product_detail', product_id=product.id) }}" class="button">عرض التفاصيل</a>
+            {% endif %}
+
+            <a href="{{ url_for('delete_product', product_id=product.id) }}" class="button delete-button">حذف</a>
+
+        </div>
+        {% endfor %}
+        </div>
+    
+    {% if not products %}
+        <p class="no-products">لا يوجد منتجات لعرضها حاليًا.</p>
+    {% endif %}
+    
+{% endblock %}
