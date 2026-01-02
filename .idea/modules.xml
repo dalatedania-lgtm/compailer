@@ -2,7 +2,13 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/CompilerProject.iml" filepath="$PROJECT_DIR$/CompilerProject.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/CompilerProject/CompilerProject.iml" filepath="$PROJECT_DIR$/CompilerProject/CompilerProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Compiller.iml" filepath="$PROJECT_DIR$/.idea/Compiller.iml" />
+      <module fileurl="file://$PROJECT_DIR$/untitled2/untitled2.iml" filepath="$PROJECT_DIR$/untitled2/untitled2.iml" />
+>>>>>>> 5a9374e63d7759a14310ca0b7ad09443a9a56af4
     </modules>
   </component>
 </project>

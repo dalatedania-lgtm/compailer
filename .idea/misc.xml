@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+<<<<<<< HEAD
   <component name="ANTLRGenerationPreferences">
     <option name="perGrammarGenerationSettings">
       <list>
@@ -47,6 +48,9 @@
     </option>
   </component>
   <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="temurin-17" project-jdk-type="JavaSDK">
+=======
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_24" default="true" project-jdk-name="24" project-jdk-type="JavaSDK">
+>>>>>>> 5a9374e63d7759a14310ca0b7ad09443a9a56af4
     <output url="file://$PROJECT_DIR$/out" />
   </component>
 </project>

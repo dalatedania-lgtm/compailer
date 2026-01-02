@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}{{ product.name }} - Product Store{% endblock %}
+
+{% block content %}
+<div class="product-detail-container">
+    <div class="product-detail">
+        <div class="product-image-large">
+            <img src="{{ product.image }}" alt="{{ product.name }}">
+        </div>
+
+        <div class="product-info">
+            <h2>{{ product.name }}</h2>
+            <p class="price">${{ product.price }}</p>
+
+            <div class="details">
+                <h3>Product Details:</h3>
+                <p>{{ product.details }}</p>
+            </div>
+
+            <div class="actions">
+                <a href="/products" class="btn">Back to Products</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
