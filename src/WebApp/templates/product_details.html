@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Details {{ product.name }}{% endblock %}
+
+{% block content %}
+
+<div class="detail-container">
+
+    <img src="{{ url_for('static', filename='images/' + product.image) }}"
+         alt="Image of {{ product.name }}"
+         class="detail-image"
+    >
+
+    <div class="detail-info">
+        <h2>{{ product.name }}</h2>
+
+        <p class="detail-price">Price: <span>{{ product.price }} $</span></p>
+
+        <h3>Details:</h3>
+        <p class="detail-description">{{ product.details }}</p>
+
+        <a href="{{ url_for('products') }}" class="button">Back to Products</a>
+    </div>
+
+</div>
+
+{% endblock %}
